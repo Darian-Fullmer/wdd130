@@ -61,9 +61,10 @@ footer p {
 body {
     background-color: #F5F5DC;
     font-family: 'Nunito Sans', sans-serif;
-     margin: 0px;
+     margin: 0px auto;
     padding: 0px;
-    max-width: 1200px
+    max-width: 1200px;
+
 }
 h1, h2, h3 {
     font-family: 'Original Surfer', sans-serif;
