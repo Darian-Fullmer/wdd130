@@ -16,14 +16,15 @@ nav {
 }
 nav a{
     text-decoration: none;
-    color:#5e6a4d;
+    color:#E0DBCC;
     align-self: center;
+        padding: 10px;
+
 }
 
 nav a:hover {
     background-color: #5e6a4d;
     color: #2a2f22;
-    padding: 10px;
 }
 .logo {
     

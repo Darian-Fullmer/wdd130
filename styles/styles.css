@@ -254,3 +254,51 @@ h2 {
 .ice-links a:hover {
     background-color: #00290A;
 }
+
+
+
+/* Client Report css */
+
+.report {
+    max-width: 1200px;
+    margin: 0 auto; 
+}
+.client-report {
+    line-height: 1.6;
+}
+.report .report-header {
+    background-color: #144F67;
+    color: #FFFFFF;
+    padding: 20px;
+    justify-content: center;
+}
+.title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.client-report h2 {
+    color: #144F67;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.developer-report h2 {
+    color: #144F67;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.reflection-report h2 {
+    color: #144F67;
+    text-align: center;
+    margin-bottom: 20px;
+}
+body.report p.answer {
+    font-family: Georgia, serif;
+    color: #006663;
+    font-style: italic;
+    font-weight: normal;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+
